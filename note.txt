@@ -1,0 +1,56 @@
+# SISTEM ANTRIAN
+
+### 1. Cara Menjalankan
+
+**Backend (Terminal 1):**
+```bash
+cd D:\Projects\Sistem-Antrian\backend
+npm run dev
+```
+
+**Frontend (Terminal 2):**
+```bash
+cd D:\Projects\Sistem-Antrian\frontend
+npm run dev
+```
+
+Buka aplikasi: `http://localhost:5173/`
+
+### 2. Halaman Aplikasi
+
+| Halaman | Alamat |
+|---|---|
+| Home / Pengunjung | `localhost:5173/` |
+| Display Antrean | `localhost:5173/display` |
+| Login Admin | `localhost:5173/admin/login` |
+| Dashboard Admin | `localhost:5173/admin/dashboard` |
+
+### 3. Login Admin
+
+- Username: `admin`
+- Password: `123`
+
+### 4. Fungsi Sistem
+
+**Pengunjung:**
+- Mengambil nomor antrean.
+- Melihat informasi antrean.
+
+**Admin:**
+- Melihat nomor yang sedang dipanggil.
+- Melihat jumlah antrean menunggu.
+- Memanggil antrean berikutnya.
+- Mereset antrean.
+- Logout.
+
+**Display:**
+- Menampilkan nomor antrean yang sedang dipanggil.
+- Memperbarui informasi secara real-time.
+
+### 5. Backend API
+
+- `GET /status` — Melihat status antrean.
+- `POST /take-queue` — Mengambil nomor antrean.
+- `POST /admin/next` — Memanggil antrean berikutnya.
+- `POST /admin/reset` — Reset antrean.
+- `GET /stream` — Update real-time.
